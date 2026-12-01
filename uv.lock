@@ -953,7 +953,7 @@ requires-dist = [
     { name = "google-search-results", specifier = ">=2.4.2" },
     { name = "litellm", specifier = ">=1.113.0.dev1" },
     { name = "nest-asyncio", specifier = ">=1.6.0" },
-    { name = "republic", specifier = ">=0.6.3" },
+    { name = "republic", specifier = ">=0.6.4" },
     { name = "smolagents", extras = ["toolkit"], specifier = ">=1.26.0" },
 ]
 
@@ -2108,7 +2108,7 @@ wheels = [
 
 [[package]]
 name = "republic"
-version = "0.6.3"
+version = "0.6.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "authlib" },
@@ -2116,9 +2116,9 @@ dependencies = [
     { name = "httpx2" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b7/af/3ddddd9b5dba94f038443f73f950dad93e801c40165944b9eaef0f63ea8d/republic-0.6.3.tar.gz", hash = "sha256:eb836c79da6c511a2e3e4aab0ae17729767cadf0ca6e13dcf6d01636e43a657e", size = 275993, upload-time = "2026-11-20T17:08:39.696Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/a4/ece8e118e06cf117d0e01755310c1c1828cd8a8ab80eba3ca3589fe8a90e/republic-0.6.4.tar.gz", hash = "sha256:316ff6898e1062850d3560e30cb7948bd55e1074d6510f9cbd0e90f42900a247", size = 283047, upload-time = "2026-11-27T10:10:47.733Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/03/66/a1f5db06904f852558e0ccdb660c7a0e972ad972da4dc8400ab887d4934f/republic-0.6.3-py3-none-any.whl", hash = "sha256:6e2cf90d157514df0083a280bd7eec50b52694443a58fe6b2cf046fe971cab57", size = 84974, upload-time = "2026-11-20T17:08:38.668Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/c0/cba66c07272b7e72693a4ec51046a8c6ba24a31f53ceb187d62584cba617/republic-0.6.4-py3-none-any.whl", hash = "sha256:7401209a939a8dd78288489a8fd2f9d0cce10b2dcd3cfbdf1f6ad6b675454f0d", size = 87080, upload-time = "2026-11-27T10:10:46.461Z" },
 ]
 
 [[package]]
