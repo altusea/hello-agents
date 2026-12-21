@@ -13,7 +13,7 @@ dependencies = [
   "litellm-core>=1.114.1",
   "nest-asyncio>=1.6.0",
   "republic>=0.6.4",
-  "smolagents[toolkit]>=1.26.0",
+  "smolagents[toolkit]>=1.26.1",
 ]
 
 [dependency-groups]
