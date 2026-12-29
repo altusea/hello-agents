@@ -325,7 +325,7 @@ wheels = [
 
 [[package]]
 name = "bub"
-version = "0.6.2"
+version = "0.6.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "loguru" },
@@ -333,9 +333,9 @@ dependencies = [
     { name = "republic" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ba/3c/9ef939d4426645779f15c4a14bd890afcf7e537d4f68260143db7fe87b28/bub-0.6.2.tar.gz", hash = "sha256:355bbb4a02c14b0f28bbe59ee4381105d0ce9c28fca3db6ddf7445c49efea0cc", size = 294349, upload-time = "2026-11-27T02:01:59.289Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/96/b07ac5b035d87d292296746acdb6a5cdc1ca6e99a0962cd5efc1d52fa804/bub-0.6.3.tar.gz", hash = "sha256:717fa9bccd0631fe029684fd9eaf8ff7479cbde838b41a5dcd862f4a587c1b80", size = 320142, upload-time = "2026-12-26T01:10:59.975Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/a4/75327e121920a1d0dd24d16ad217a03b271b4669dcd012f2b2d176b28183/bub-0.6.2-py3-none-any.whl", hash = "sha256:3966c5b9e8cf017ef07d0842c50ee509249f40bacba44b59cebeee0db88ebefd", size = 218996, upload-time = "2026-11-27T02:01:57.719Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/c5/9f5cb6ab10838887d1930ffc635b2e2b5783ae9da449f1650992e4dcf441/bub-0.6.3-py3-none-any.whl", hash = "sha256:05ca0643a33623e31f62aaa18346bb4af44e11e788ebbef653a8c68b52e8b375", size = 227647, upload-time = "2026-12-26T01:10:58.773Z" },
 ]
 
 [[package]]
@@ -1053,7 +1053,7 @@ dev = [
 requires-dist = [
     { name = "aiohttp", specifier = ">=3.14.5" },
     { name = "any-llm-sdk", extras = ["all"], specifier = ">=1.47.0" },
-    { name = "bub", specifier = ">=0.6.2" },
+    { name = "bub", specifier = ">=0.6.3" },
     { name = "cryptography", specifier = ">=51.0.1" },
     { name = "google-search-results", specifier = ">=2.4.2" },
     { name = "litellm-core", specifier = ">=1.115.1" },
